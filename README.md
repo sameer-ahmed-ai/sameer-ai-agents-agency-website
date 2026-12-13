@@ -19,7 +19,7 @@ pricing plans and FAQs — with a working lead system behind the contact form.
 - Contact form with plan/service pre-selection
 - Form leads are sent to an **n8n Lead Agent** that scores them HOT/WARM/COLD,
   saves them to Google Sheets, emails the client an auto-reply and alerts me instantly
-  (see [n8n-website-lead-agent](https://github.com/Sameer4240360/n8n-website-lead-agent))
+  (see [n8n-website-lead-agent](https://github.com/sameer-ahmed-ai/n8n-website-lead-agent))
 - AI support chatbot (Botpress) that answers visitor questions and can save interested
   visitors as leads through the same Lead Agent
 - WhatsApp contact route as a fallback so no lead is lost
@@ -43,4 +43,4 @@ npx serve .
 ## Author
 
 **Sameer Ahmed** — [LinkedIn](https://www.linkedin.com/in/sameer-ahmed-75111a359/) ·
-[GitHub](https://github.com/Sameer4240360)
+[GitHub](https://github.com/sameer-ahmed-ai)
