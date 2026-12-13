@@ -4,6 +4,8 @@ Live website for **Sameer AI Agents Agency**, my AI agents and automation agency
 
 🌐 **Live:** https://sameer-ai-agency.vercel.app
 
+![Sameer AI Agents Agency website](screenshots/agency-website.png)
+
 ## About
 
 The site presents our AI services (custom AI agents, AI chatbots, workflow automation,
