@@ -14,7 +14,12 @@
 <meta property="og:title" content="Sameer AI Agents Agency — Custom AI Solutions & Automation">
 <meta property="og:description" content="Custom AI agents, chatbots and workflow automation that work 24/7 for your business.">
 <meta property="og:url" content="https://sameer-ai-agency.vercel.app/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://sameer-ai-agency.vercel.app/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sameer AI Agents Agency website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sameer-ai-agency.vercel.app/og-image.jpg">
 <meta name="twitter:title" content="Sameer AI Agents Agency — Custom AI Solutions & Automation">
 <meta name="twitter:description" content="Custom AI agents, chatbots and workflow automation that work 24/7 for your business.">
 <script type="application/ld+json">
@@ -348,8 +353,8 @@ function sendLead(e){
   if(sv) lines.push('Service: '+sv);
   if(selectedPlan) lines.push('Plan: '+selectedPlan);
   lines.push('Message: '+m);
-  // Lead Agent (n8n): send the lead to be scored HOT/WARM/COLD.
-  // The WhatsApp route is kept as a backup so no lead is lost.
+  // Lead Agent (n8n): lead ko HOT/WARM/COLD score karne ke liye bhejo.
+  // WhatsApp wala rasta backup ke tor par rakha hai taake koi lead zaya na ho.
   fetch('https://sameer-ai-agency.app.n8n.cloud/webhook/website-lead',{
     method:'POST',
     headers:{'Content-Type':'application/json'},
