@@ -348,8 +348,8 @@ function sendLead(e){
   if(sv) lines.push('Service: '+sv);
   if(selectedPlan) lines.push('Plan: '+selectedPlan);
   lines.push('Message: '+m);
-  // Lead Agent (n8n): lead ko HOT/WARM/COLD score karne ke liye bhejo.
-  // WhatsApp wala rasta backup ke tor par rakha hai taake koi lead zaya na ho.
+  // Lead Agent (n8n): send the lead to be scored HOT/WARM/COLD.
+  // The WhatsApp route is kept as a backup so no lead is lost.
   fetch('https://sameer-ai-agency.app.n8n.cloud/webhook/website-lead',{
     method:'POST',
     headers:{'Content-Type':'application/json'},
